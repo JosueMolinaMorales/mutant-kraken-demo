@@ -1,0 +1,28 @@
+{
+  "general": {
+    "operators": [
+      "ArithmeticReplacementOperator",
+      "UnaryRemovalOperator",
+      "LogicalReplacementOperator",
+      "RelationalReplacementOperator",
+      "AssignmentReplacementOperator",
+      "UnaryReplacementOperator",
+      "NotNullAssertionOperator",
+      "ElvisRemoveOperator",
+      "ElvisLiteralChangeOperator",
+      "LiteralChangeOperator",
+      "ExceptionChangeOperator",
+      "WhenRemoveBranchOperator",
+      "RemoveLabelOperator",
+      "FunctionalBinaryReplacementOperator",
+      "FunctionalReplacementOperator"
+    ]
+  },
+  "ignore": {
+    "ignore_files": ["^.*Test\\.[^.]*$"],
+    "ignore_directories": ["dist", "build", "bin", ".gradle", ".idea", "gradle"]
+  },
+  "threading": { "max_threads": 8 },
+  "output": { "display_end_table": false },
+  "logging": { "log_level": "info" }
+}
